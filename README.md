@@ -19,7 +19,7 @@ Thanh Nguyen Canh, Xiem HoangVan, Nak Young Chong"**Enhancing Social Robot Navig
 ```
 
 ## Our proposed:
-<img src="https://github.com/thanhnguyencanh/SGan-TEB/blob/main/docs/overview.png" width="750px">
+<img src="https://github.com/pairs-lab/SGan-TEB/blob/main/docs/overview.png" width="750px">
  
 ## Requirements
 * ubuntu 20.04
@@ -30,7 +30,7 @@ Thanh Nguyen Canh, Xiem HoangVan, Nak Young Chong"**Enhancing Social Robot Navig
 
 * 1. Step 1: Clone this repo
 ```
-git clone https://github.com/thanhnguyencanh/SGan-TEB
+git clone https://github.com/pairs-lab/SGan-TEB
 
 catkin build
 cd SGan-TEB
